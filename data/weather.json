@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-16T17:51:33.091Z",
+  "fetchedAt": "2026-12-16T23:54:12.063Z",
   "location": "Abuja, Nigeria",
   "coordinates": {
     "lat": 9.0765,
     "lon": 7.3986
   },
-  "temperatureC": 28.1,
-  "windSpeedKmh": 6.1,
+  "temperatureC": 24.3,
+  "windSpeedKmh": 18,
   "precipitationMm": 0,
   "precipitationProbabilityPct": 0,
   "conditions": "Clear sky",
